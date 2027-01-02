@@ -25,5 +25,7 @@ If you discover a security vulnerability, please do not open a public issue. Rep
 
 ## Links
 
+* **Public Roadmap:** [View Upcoming Features](ROADMAP.md)
+* **Documentation & Guides:** [TenPinVille Wiki](https://github.com/TenPinVille/support/wiki)
 * **Website:** [https://tenpinville.com](https://tenpinville.com)
 * **Organization:** [TenPinVille LLC](https://github.com/tenpinville)
